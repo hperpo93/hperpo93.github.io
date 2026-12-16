@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <div class="site">
+    <a class="mark" href="/" aria-label="Home"><img src="/assets/icon.svg" width="36" height="36" alt=""></a>
+    <a class="name" href="/">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>About</a>
+      <a href="/writing/"{% if page.url == "/writing/" or page.layout == "post" %} aria-current="page"{% endif %}>Writing</a>
+    </nav>
+    <main>
+{{ content }}
+    </main>
+    <footer>
+      <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+      <span><a href="https://github.com/hperpo93">GitHub</a> <a href="/feed.xml">RSS</a></span>
+    </footer>
+  </div>
+</body>
+</html>

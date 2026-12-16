@@ -1,0 +1,16 @@
+title: Hipolito Perpo
+description: Notes on running real servers with AI agents.
+author: Hipolito Perpo
+url: https://hperpo93.github.io
+lang: en
+timezone: Asia/Manila
+permalink: /:title/
+theme: null
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+exclude: [README.md]
