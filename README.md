@@ -1,3 +1,24 @@
-# hperpo93.github.io
+# Hipolito Perpo
 
-Source of [hperpo93.github.io](https://hperpo93.github.io). A post is a Markdown file in `_posts/`, named `YYYY-MM-DD-name.md`.
+My personal blog: **[hperpo93.github.io](https://hperpo93.github.io)**
+
+This is where I write about my journey as a:
+
+- **Worker**, figuring it out like everybody else
+- **Sysadmin**, who has restarted things and hoped
+- **DevOps person**, automating a five-minute job for three days
+- **Frustrated dev**, because it worked on my machine
+- **Vibecoder**, arguing with an AI and sometimes losing
+
+Plus whatever random thoughts don't fit anywhere else.
+
+No schedule and no big lessons promised. Just what I'm working on, what broke, and what I learned from it.
+
+## Start here
+
+- [Every Morning, It Had Never Met Me](https://hperpo93.github.io/why-i-built-pol/): why I built a notebook for my AI agent
+- [The Tao of pol](https://hperpo93.github.io/the-tao-of-pol/): the principles that came out of it
+
+## How it works
+
+Plain Markdown, built by GitHub Pages. Each post is a file in `_posts/`, named `YYYY-MM-DD-name.md`. Pushing to `main` publishes it.
