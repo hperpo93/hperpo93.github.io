@@ -17,5 +17,6 @@ This series is how it came about and what I learned building it. Each part stand
 - **The first two parts are the why**: the problem, and the principles that came out of it.
 - **The next few are about trust**: never guessing a server, putting the real limits in the login instead of the prompt, and keeping the command behind every finding.
 - **After that, it's about the notes themselves**: why plain files, where good procedures come from, and why the folders come last.
+- **The last part is how to start your own**, by hand, with an example of every file.
 
 pol is my own setup for now, and I plan to share it later. In the meantime, the procedures it collected along the way are on the [Skills]({{ "/skills/" | relative_url }}) page, and the small lessons are in [Notes]({{ "/notes/" | relative_url }}).
