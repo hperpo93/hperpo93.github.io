@@ -25,6 +25,8 @@ Plain Markdown, built by GitHub Pages. Each post is a file in `_posts/`, named `
 
 A series is one entry in `_data/series.yml` (title, address, one line about it) and one page using `layout: series` for its introduction, like `pol.md`. A post joins it with `series: <name>` and `part: N` at the top. That adds the "Part N of M" label, the links to the previous and next part, its place on the series page, and a small tag next to it on the Writing page. The Writing page lists the series at the top, then every post, newest first, whatever the topic.
 
+For a diagram, use a ```` ```mermaid ```` code block in any post, note or skill. It is drawn in the browser by Mermaid (pinned in `_includes/mermaid.html`), which loads only on pages that have a diagram and follows the reader's light or dark mode. Without JavaScript the diagram's text shows instead.
+
 Short notes go in `_notes/` and skills in `_skills/`, one file each, with a `title`, `date` and `description`. They show up under Notes and Skills.
 
 After adding a post, run `python3 _tools/banners.py`. It makes the banner that Facebook and LinkedIn show when the link is shared.

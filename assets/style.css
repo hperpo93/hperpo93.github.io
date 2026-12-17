@@ -71,3 +71,5 @@ a.plain { color: inherit; text-decoration: none; } a.plain:hover { color: var(--
 .posts .entry { flex: 1; }
 .posts .entry a { display: block; }
 .tag { display: block; margin-top: 2px; color: var(--muted); font: 13px/1.4 var(--sans); }
+pre.mermaid { background: none; padding: 0; margin: 28px 0; text-align: center; overflow-x: auto; }
+pre.mermaid svg { max-width: 100%; height: auto; }

@@ -27,5 +27,8 @@
       <span><a href="https://github.com/hperpo93">GitHub</a> <a href="/feed.xml">RSS</a></span>
     </footer>
   </div>
+{%- if content contains 'language-mermaid' %}
+{% include mermaid.html %}
+{%- endif %}
 </body>
 </html>
