@@ -10,7 +10,7 @@ Lately an AI agent does a lot of that work beside me. I'm interested in how to m
 
 **A confident answer is not the same as a verified result.**
 
-This is where I write about the journey: as a worker, a sysadmin, a DevOps person, a frustrated dev and, lately, a vibecoder. Some random thoughts will get in too.
+This is where I write about the journey: as a worker, a sysadmin, a DevOps person, a frustrated dev and, lately, a vibecoder, which is exactly why I care so much about checking the work. Whatever else I learn the hard way goes here too.
 
 Every morning, my AI agent had forgotten everything we fixed the day before. [So I built it a notebook]({% post_url 2026-12-16-why-i-built-pol %}). It's called pol, it's my own setup for now, and I plan to share it later. The principles behind it are in [The Tao of pol]({% post_url 2026-12-16-the-tao-of-pol %}), and the whole story is [a series you can read in order](/pol/).
 
@@ -18,6 +18,7 @@ Along the way my agent and I kept the procedures worth repeating, on [Skills](/s
 
 ## A few things I believe
 
-- Automation should make things more predictable, not more mysterious.
-- Documentation is part of the system, not an afterthought.
-- Sometimes the simplest tool is the one worth keeping.
+- [If I can't run the command again, it's a rumour.]({% post_url 2026-12-17-a-finding-without-its-command-is-a-rumour %})
+- [The limit belongs in the login, not the prompt.]({% post_url 2026-12-17-a-prompt-is-not-a-permission-boundary %})
+- [Write the procedure after the work, not before.]({% post_url 2026-12-17-let-the-work-write-the-runbook %})
+- [Redundancy is three things that can't fail for the same reason.]({% post_url 2026-12-17-one-host-held-the-front-door %})

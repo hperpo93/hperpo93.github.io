@@ -50,12 +50,12 @@ reads the file. So can you, and so can whoever comes after you.
 
 Markdown and YAML, in git. You can read them, search them, compare them and fix
 them by hand. If pol disappeared tomorrow, the wiki would still be useful. That
-is the test of whether you own your knowledge or rent it.
+is the test of whether you own your knowledge or rent it. ([More]({% post_url 2026-12-17-why-i-chose-files-over-a-database %}).)
 
 ### 3. Never guess a host
 
 A name is in the vault, or the agent stops and asks. The pause is cheap. The
-wrong machine is not.
+wrong machine is not. ([More]({% post_url 2026-12-17-never-guess-a-host %}).)
 
 ### 4. Know what the agent was told
 
@@ -79,7 +79,7 @@ ends in a report. Changing is separate work, and a person says yes to it.
 
 A prompt is a request. An allowlist is a seatbelt. The credential is the lock:
 if the auditor's login can only read, the auditor can only read, whatever it was
-told and whatever it decides.
+told and whatever it decides. ([More]({% post_url 2026-12-17-a-prompt-is-not-a-permission-boundary %}).)
 
 ### 8. Leave state, not a transcript
 
@@ -88,27 +88,20 @@ true lines are worth more than five thousand lines of chat.
 
 ### 9. A finding without its command is a rumour
 
-A hosting provider once told us that one of our machines was attacking others.
-An agent audited it and found the cause: one container. It was right, and we
-were still blind. We had the answer and no idea how it had been reached.
-
-So keep the trail. Every finding should carry the command that showed it and
-what came back, so that you can run it again next month, without the agent, and
-see for yourself.
+An answer you can't check is a story. Every finding carries the command that
+showed it and what came back, so you can run it again next month, without the
+agent, and see for yourself. ([Why]({% post_url 2026-12-17-a-finding-without-its-command-is-a-rumour %}).)
 
 ### 10. Small and trusted beats large and clever
 
 A stale runbook makes an agent confidently wrong. Keep the few things that are
-true. Delete the rest.
+true. Delete the rest. ([More]({% post_url 2026-12-17-let-the-work-write-the-runbook %}).)
 
 ### 11. Let the order come last
 
 Draw the categories first and you will spend your days forcing things into them.
-That is guessing again, this time about your own knowledge. Do the work, write it
-down where it happened, and later look at what has gathered. The same procedure
-in three places is one skill. The thing that fits nowhere is either badly
-written or the first of something new. Holmes goes from the theory to the
-evidence. We keep someone who goes the other way.
+Do the work, write it down where it happened, and later look at what has
+gathered: the same procedure in three places is one skill. ([More]({% post_url 2026-12-17-dont-draw-the-folders-first %}).)
 
 ### 12. Use the agent you already have
 

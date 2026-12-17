@@ -88,68 +88,30 @@ The notebook currently has a few different kinds of pages:
 
 Each of the things that bothered me became a rule.
 
-- If a host isn't in the address book, the agent stops and asks. It doesn't invent one.
+- If a host isn't in the address book, the agent stops and asks. It doesn't [invent one]({% post_url 2026-12-17-never-guess-a-host %}).
 - The notebook never stores passwords, only credential references. The actual value is retrieved when a command needs it.
 - Each company has its own context, so a session for one company isn't handed another company's information.
 - When work ends, the agent updates the bookmark so the next session knows where to pick things up.
 
-I chose plain files on purpose. I can read them without running anything, search them, compare changes in Git, and fix them by hand.
+I chose [plain files on purpose]({% post_url 2026-12-17-why-i-chose-files-over-a-database %}). I can read them without running anything, search them, compare changes in Git, and fix them by hand.
 
 If I stopped using pol tomorrow, I'd still have the notebook.
 
 And because the knowledge belongs to me rather than a particular chat product, I can change agents without having to rebuild everything they need to know.
 
-## How the recipes get written
+## The recipes come from the work
 
-Skills are the recipes in that notebook. They tell the agent how to do a job, step by step.
+Skills are the recipes in that notebook: how to do a job, step by step. I don't write them in advance. A recipe written before the work comes from memory, and it's wrong in exactly the places that matter.
 
-It's tempting to sit down and write fifty of them on day one. I don't recommend it. A recipe written before you've done the work comes from memory, so it's wrong in exactly the places that matter. You usually find out at the worst possible moment.
-
-The good ones come out of real work.
-
-One day, a database node stopped reporting properly because its password had been changed in one place and not in another. We worked out the cause, fixed it, and then met the same problem on other servers. By then it wasn't an incident anymore. It was a procedure.
-
-So it became a skill. When a harder version turned up, where the whole cluster was left without a leader, the fix for that went into the same page.
-
-That's the pattern I follow now:
-
-1. **Do the work.** Solve the real problem and keep the report.
-2. **Notice the repeat.** Once is a story. If it took several attempts, or it keeps coming back, it's worth writing down.
-3. **Let the agent draft it.** It was there for the whole thing, including the parts that didn't work. It proposes the skill, and I decide whether it's worth keeping.
-4. **Take the names out.** Real servers become placeholders such as `<DB_HOST>`, so the same recipe works for every company and gives nothing away about any of them.
-5. **Keep the scars.** Each skill says when to use it, what to check first, the steps, how to know it worked, how to undo it, and what went wrong last time. That last part is often the most valuable.
-
-The agent doesn't read every recipe each time. It sees a short list with one line about each, and opens the one it needs.
-
-There's also a cleaner. One of pol's roles is called **anti-holmes**. Sherlock Holmes is famous for starting with a theory and working down to the evidence. This one goes the other way. It reads everything I've written, notices when the same procedure exists in two or three places, and suggests turning them into one. It can suggest, but it doesn't delete. Sometimes there's a good reason a copy exists, and only a person knows it.
-
-I don't plan the categories in advance either. They come from what has gathered.
-
-So the notebook isn't something I finished and handed over. It gets better because the work keeps happening.
+Mine come out of real incidents. A fix that keeps coming back becomes a skill, with the real names taken out and the scars left in. How that works is [its own part of this series]({% post_url 2026-12-17-let-the-work-write-the-runbook %}), and so is [how the notebook gets tidied later]({% post_url 2026-12-17-dont-draw-the-folders-first %}), without drawing the folders first.
 
 ## Then I wanted to see its work
 
-Later, I realized I was missing something else.
+Later, I noticed something else was missing.
 
-A hosting provider once reported that one of our servers was attacking other machines. I asked an agent to investigate. It audited the server and found the cause: a compromised container.
+A hosting provider once reported that one of our servers was attacking other machines. An agent audited it and found the cause: a compromised container. It was the right answer, and I still felt blind. I had the conclusion, but not the commands behind it, so I couldn't check it or run it again.
 
-It was the right answer, but I still felt blind.
-
-I had the conclusion, but no reliable way to understand how the agent reached it. I couldn't easily check the commands it had run, inspect the original output, or repeat the investigation later.
-
-That bothered me more than I expected.
-
-So I introduced another rule: every finding must include the command that produced it and the output that came back.
-
-For example:
-
-| Severity | Finding                          | Evidence               |
-| -------- | -------------------------------- | ---------------------- |
-| HIGH     | Disk is nearly full on `db-01` | `df -h /` → `94%` |
-
-Now I can run the same check next month, without the agent, and see for myself whether anything has changed.
-
-The agent can help interpret the results, but the underlying evidence should never depend on trusting its interpretation.
+So every finding now carries the command that produced it and the output that came back. [Part 5]({% post_url 2026-12-17-a-finding-without-its-command-is-a-rumour %}) is about why that matters so much.
 
 That changed what pol was becoming.
 
@@ -170,7 +132,7 @@ pol is not an AI agent. It doesn't have its own model, planning loop, or autonom
 
 It isn't a password vault either. It knows which credentials to request, but it doesn't become the permanent home for their values.
 
-And it isn't a security boundary by itself. For infrastructure access, I rely on actual permission boundaries, not instructions in a prompt. An agent that only needs to inspect a system gets credentials that cannot modify it.
+And it isn't a security boundary by itself. For infrastructure access, I rely on [actual permission boundaries]({% post_url 2026-12-17-a-prompt-is-not-a-permission-boundary %}), not instructions in a prompt. An agent that only needs to inspect a system gets credentials that cannot modify it.
 
 Most importantly, pol still depends on the quality of its notebook.
 
@@ -190,7 +152,7 @@ Open a private Git repository. Write down your servers, your rules, the decision
 
 Ask your agent to read those notes before starting work and update them before finishing. Require evidence behind its findings. Give it only the permissions it actually needs.
 
-Start small. Let the structure grow out of the work.
+Start small. Let the structure grow out of the work. If you want a head start, [Part 9]({% post_url 2026-12-17-start-your-own-pol %}) has an example layout with a basic version of every file.
 
 That's the idea behind pol. The principles I ended up with are written down separately, in [The Tao of pol]({% post_url 2026-12-16-the-tao-of-pol %}).
 
