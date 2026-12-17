@@ -23,4 +23,6 @@ No schedule and no big lessons promised. Just what I'm working on, what broke, a
 
 Plain Markdown, built by GitHub Pages. Each post is a file in `_posts/`, named `YYYY-MM-DD-name.md`. Pushing to `main` publishes it.
 
+Short notes go in `_notes/` and skills in `_skills/`, one file each, with a `title`, `date` and `description`. They show up under Notes and Skills.
+
 After adding a post, run `python3 _tools/banners.py`. It makes the banner that Facebook and LinkedIn show when the link is shared.

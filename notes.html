@@ -1,0 +1,10 @@
+---
+layout: default
+title: Notes
+permalink: /notes/
+---
+<h1 class="hidden">Notes</h1>
+<p class="intro">Short things I learned, usually the hard way. Too small for a post, too useful to forget.</p>
+<ul class="posts">
+{% assign notes = site.notes | sort: "date" | reverse %}{% for note in notes %}  <li><a href="{{ note.url }}">{{ note.title }}</a><time datetime="{{ note.date | date_to_xmlschema }}">{{ note.date | date: "%B %-d, %Y" }}</time></li>
+{% endfor %}</ul>

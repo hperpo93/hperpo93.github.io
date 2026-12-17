@@ -16,4 +16,11 @@ defaults:
       image: {path: /assets/social/default.png, width: 1200, height: 630, alt: Hipolito Perpo}
   - scope: {path: "", type: posts}
     values: {layout: post}
+  - scope: {path: "", type: notes}
+    values: {layout: post}
+  - scope: {path: "", type: skills}
+    values: {layout: post}
+collections:
+  notes: {output: true, permalink: /notes/:title/}
+  skills: {output: true, permalink: /skills/:title/}
 exclude: [README.md]

@@ -50,3 +50,4 @@ footer a { color: inherit; margin-left: 16px; }
   main { margin-top: 36px; } footer { margin-top: 64px; }
   h1 { font-size: 27px; }
   .posts li { display: block; } .posts time { display: block; margin-top: 2px; } }
+.intro { color: var(--muted); margin-bottom: 28px; }
