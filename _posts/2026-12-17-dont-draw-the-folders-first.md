@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 8
 title: "Don't Draw the Folders First"
 date: 2026-12-17 14:38:05 +0800
 description: "Most notes systems start with a tree of folders, drawn on the day you know least. Here's the other way round: do the work first, and let the categories come from what you wrote."

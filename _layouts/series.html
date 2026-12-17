@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{%- assign s = site.data.series[page.series] %}
+{%- assign parts = site.posts | where: "series", page.series | sort: "part" %}
+<article>
+  <p class="series">A series · {{ parts.size }} parts</p>
+  <h1>{{ page.title }}</h1>
+{{ content }}
+  <h2>The parts, in order</h2>
+  <ol class="posts series-list">
+  {% for post in parts %}  <li><span class="part">Part {{ post.part }}</span><a href="{{ post.url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></li>
+  {% endfor %}</ol>
+</article>

@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 5
 title: "A Finding Without Its Command Is a Rumour"
 date: 2026-12-17 11:20:18 +0800
 description: "How to get an AI agent's server audit into a shape you can check, repeat and argue with."

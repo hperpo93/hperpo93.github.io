@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 3
 title: "Never Guess a Host"
 date: 2026-12-17 10:11:08 +0800
 description: "Why an AI agent needs one place that says which servers exist, and what it should do when a name isn't there."

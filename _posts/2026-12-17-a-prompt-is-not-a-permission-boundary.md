@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 4
 title: "A Prompt Is Not a Permission Boundary"
 date: 2026-12-17 10:33:21 +0800
 description: "Telling an AI agent to be careful isn't security. What actually stops it is the login you give it."

@@ -4,6 +4,19 @@ title: Writing
 permalink: /writing/
 ---
 <h1 class="hidden">Writing</h1>
+<h2 id="series">Series</h2>
+<ul class="series-index">
+{%- for entry in site.data.series %}
+  {%- assign key = entry[0] %}{% assign s = entry[1] %}
+  {%- assign parts = site.posts | where: "series", key %}
+  {%- if parts.size > 0 %}
+  <li><a href="{{ s.url }}">{{ s.title }}</a><span>{{ s.tagline }} {{ parts.size }} parts.</span></li>
+  {%- endif %}
+{%- endfor %}
+</ul>
+<h2 id="all">All writing</h2>
 <ul class="posts">
-{% for post in site.posts %}  <li><a href="{{ post.url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></li>
-{% endfor %}</ul>
+{%- for post in site.posts %}
+  <li><div class="entry"><a href="{{ post.url }}">{{ post.title }}</a>{% if post.series %}{% assign s = site.data.series[post.series] %}<span class="tag">{{ s.title }} · Part {{ post.part }}</span>{% endif %}</div><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></li>
+{%- endfor %}
+</ul>

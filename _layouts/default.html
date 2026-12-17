@@ -15,7 +15,7 @@
     <a class="name" href="/">{{ site.title }}</a>
     <nav aria-label="Main">
       <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
-      <a href="/writing/"{% if page.url == "/writing/" or page.collection == "posts" %} aria-current="page"{% endif %}>Writing</a>
+      <a href="/writing/"{% if page.url == "/writing/" or page.collection == "posts" or page.layout == "series" %} aria-current="page"{% endif %}>Writing</a>
       <a href="/notes/"{% if page.url == "/notes/" or page.collection == "notes" %} aria-current="page"{% endif %}>Notes</a>
       <a href="/skills/"{% if page.url == "/skills/" or page.collection == "skills" %} aria-current="page"{% endif %}>Skills</a>
     </nav>

@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 6
 title: "Why I Chose Files Over a Database"
 date: 2026-12-17 11:23:18 +0800
 description: "An AI agent's knowledge base can be a folder of Markdown and YAML in Git. Here's why that works, and where it loses."

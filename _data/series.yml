@@ -1,0 +1,5 @@
+# One entry per series. A post joins one with `series: <key>` and `part: N` at the top.
+pol:
+  title: pol
+  url: /pol/
+  tagline: How I gave my AI agent a notebook, and what I learned doing it.

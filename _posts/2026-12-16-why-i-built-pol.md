@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 1
 title: "Every Morning, It Had Never Met Me"
 date: 2026-12-16 12:00:00 +0800
 description: "Why I built a Personal Operations Layer for working with AI agents."

@@ -1,5 +1,7 @@
 ---
 layout: post
+series: pol
+part: 2
 title: "The Tao of pol"
 date: 2026-12-16 09:00:00 +0800
 description: "Twelve principles for working with an AI agent on real machines."
