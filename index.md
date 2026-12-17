@@ -19,9 +19,3 @@ I'm building [pol]({% post_url 2026-12-16-why-i-built-pol %}), a Personal Operat
 - Automation should make things more predictable, not more mysterious.
 - Documentation is part of the system, not an afterthought.
 - Sometimes the simplest tool is the one worth keeping.
-
-## Recent writing
-
-<ul class="posts">
-{% for post in site.posts limit:5 %}  <li><a href="{{ post.url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></li>
-{% endfor %}</ul>

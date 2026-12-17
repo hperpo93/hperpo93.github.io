@@ -21,6 +21,7 @@ h1, h2, h3 { color: var(--strong); font-family: var(--sans); line-height: 1.25; 
 h1 { font-size: 32px; letter-spacing: -.02em; margin: 0 0 8px; }
 h2 { font-size: 22px; letter-spacing: -.01em; margin: 48px 0 12px; }
 h3 { font-size: 18px; margin: 32px 0 8px; }
+main > h2 { font: 700 17px/1.7 var(--serif); letter-spacing: 0; margin: 32px 0 8px; }
 p, ul, ol { margin: 0 0 20px; }
 li + li { margin-top: 6px; }
 strong { color: var(--strong); }
