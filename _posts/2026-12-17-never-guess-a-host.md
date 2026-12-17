@@ -106,7 +106,7 @@ I should be honest about what this does and doesn't do.
 
 What limits the damage is access. If the agent's login can only read, a wrong guess means it read the wrong log. That's embarrassing, and I can live with it. If the login is root everywhere, then a polite sentence in a text file is all that stands between a guess and a restart.
 
-That deserves its own post, so I'll stop there.
+That deserves its own post, so I wrote one: [A Prompt Is Not a Permission Boundary]({% post_url 2026-12-17-a-prompt-is-not-a-permission-boundary %}).
 
 ## Try it
 
