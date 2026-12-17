@@ -29,6 +29,8 @@ strong { color: var(--strong); }
 code { font: .85em ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; background: var(--soft); padding: 2px 5px; border-radius: 4px; }
 pre { overflow-x: auto; background: var(--soft); padding: 16px; border-radius: 6px; }
 pre code { padding: 0; background: none; }
+article img { display: block; max-width: 100%; height: auto; margin: 32px auto; }
+@media (min-width: 761px) { .wide img { width: calc(100% + 200px); max-width: none; margin-left: -200px; } }
 blockquote { margin: 24px 0; padding-left: 20px; border-left: 3px solid var(--accent); }
 table { display: block; overflow-x: auto; border-collapse: collapse; margin: 0 0 28px; font: 15px/1.5 var(--sans); }
 th, td { text-align: left; padding: 10px 24px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }

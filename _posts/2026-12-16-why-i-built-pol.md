@@ -155,6 +155,13 @@ It started as a way for the agent to know what I know.
 
 It became a way for me to know what the agent did.
 
+Put together, it looks like this:
+
+<picture class="wide">
+  <source media="(max-width: 760px)" srcset="/assets/how-pol-works-phone.svg" width="480" height="714">
+  <img src="/assets/how-pol-works.svg" width="980" height="570" alt="How pol works, as a loop. pol reads your notebook and tells the agent what it needs. The agent asks to run a command and you say yes or no. It runs on your servers, with the password fetched at that moment. The findings and their commands are saved back into the notebook for the next session.">
+</picture>
+
 ## What it is not
 
 pol is not an AI agent. It doesn't have its own model, planning loop, or autonomous execution process. It doesn't run infrastructure changes while I sleep.
