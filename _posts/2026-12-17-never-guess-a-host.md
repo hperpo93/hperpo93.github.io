@@ -3,6 +3,11 @@ layout: post
 title: "Never Guess a Host"
 date: 2026-12-17 10:11:08 +0800
 description: "Why an AI agent needs one place that says which servers exist, and what it should do when a name isn't there."
+image:
+  path: /assets/social/never-guess-a-host.png
+  width: 1200
+  height: 630
+  alt: "Never Guess a Host"
 ---
 
 *Why my AI agent has to stop and ask when it doesn't know a server.*

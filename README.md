@@ -22,3 +22,5 @@ No schedule and no big lessons promised. Just what I'm working on, what broke, a
 ## How it works
 
 Plain Markdown, built by GitHub Pages. Each post is a file in `_posts/`, named `YYYY-MM-DD-name.md`. Pushing to `main` publishes it.
+
+After adding a post, run `python3 _tools/banners.py`. It makes the banner that Facebook and LinkedIn show when the link is shared.

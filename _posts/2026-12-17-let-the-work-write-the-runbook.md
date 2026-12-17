@@ -3,6 +3,11 @@ layout: post
 title: "Let the Work Write the Runbook"
 date: 2026-12-17 11:26:18 +0800
 description: "The procedures I trust came out of real incidents. The ones I wrote in advance are still waiting for their first day at work."
+image:
+  path: /assets/social/let-the-work-write-the-runbook.png
+  width: 1200
+  height: 630
+  alt: "Let the Work Write the Runbook"
 ---
 
 *Why the best procedures come from bad days.*

@@ -3,6 +3,11 @@ layout: post
 title: "The Tao of pol"
 date: 2026-12-16 09:00:00 +0800
 description: "Twelve principles for working with an AI agent on real machines."
+image:
+  path: /assets/social/the-tao-of-pol.png
+  width: 1200
+  height: 630
+  alt: "The Tao of pol"
 ---
 
 *The principles behind my Personal Operations Layer.*

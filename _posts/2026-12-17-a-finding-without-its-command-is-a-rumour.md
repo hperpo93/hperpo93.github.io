@@ -3,6 +3,11 @@ layout: post
 title: "A Finding Without Its Command Is a Rumour"
 date: 2026-12-17 11:20:18 +0800
 description: "How to get an AI agent's server audit into a shape you can check, repeat and argue with."
+image:
+  path: /assets/social/a-finding-without-its-command-is-a-rumour.png
+  width: 1200
+  height: 630
+  alt: "A Finding Without Its Command Is a Rumour"
 ---
 
 *Making an AI agent's audit something you can check.*

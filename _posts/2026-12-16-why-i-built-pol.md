@@ -3,6 +3,11 @@ layout: post
 title: "Every Morning, It Had Never Met Me"
 date: 2026-12-16 12:00:00 +0800
 description: "Why I built a Personal Operations Layer for working with AI agents."
+image:
+  path: /assets/social/why-i-built-pol.png
+  width: 1200
+  height: 630
+  alt: "Every Morning, It Had Never Met Me"
 ---
 
 *Why I built a Personal Operations Layer for working with AI agents.*

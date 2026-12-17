@@ -3,6 +3,11 @@ layout: post
 title: "A Prompt Is Not a Permission Boundary"
 date: 2026-12-17 10:33:21 +0800
 description: "Telling an AI agent to be careful isn't security. What actually stops it is the login you give it."
+image:
+  path: /assets/social/a-prompt-is-not-a-permission-boundary.png
+  width: 1200
+  height: 630
+  alt: "A Prompt Is Not a Permission Boundary"
 ---
 
 *Why telling an AI agent to be careful isn't security.*
