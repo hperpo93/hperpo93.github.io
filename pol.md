@@ -19,4 +19,4 @@ This series is how it came about and what I learned building it. Each part stand
 - **After that, it's about the notes themselves**: why plain files, where good procedures come from, and why the folders come last.
 - **The last part is how to start your own**, by hand, with an example of every file.
 
-pol is my own setup for now, and I plan to share it later. In the meantime, the procedures it collected along the way are on the [Skills]({{ "/skills/" | relative_url }}) page, and the small lessons are in [Notes]({{ "/notes/" | relative_url }}).
+**Where pol stands.** pol is a personal project, and the tool itself isn't published: it's still being developed, and I'm the only one using it. Everything you need to use the ideas is here, though. The principles and examples are in this series, [Part 9]({% post_url 2026-12-17-start-your-own-pol %}) shows how to set up the same thing by hand, the procedures it collected along the way are on the [Skills]({{ "/skills/" | relative_url }}) page, and the small lessons are in [Notes]({{ "/notes/" | relative_url }}).
