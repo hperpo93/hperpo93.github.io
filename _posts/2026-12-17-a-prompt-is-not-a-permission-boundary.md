@@ -139,11 +139,11 @@ So there are two separate questions:
 
 You want both. A good login in a messy room can be walked around, and a tidy room doesn't help much if the one key in it is root.
 
-pol only helps with the first one. It isn't a sandbox, and my agent still works in the messy room.
+pol only helps with the first one. It isn't a sandbox, so the room is still your job.
 
 ## My own homework
 
-You may have noticed I haven't said I fixed the audit user on those servers. As I write this, it's still an open item in the report, with a priority and everything.
+You may be wondering about my own audit user. When that report was written, I didn't have one.
 
 I knew the principle. It's even in [The Tao of pol]({% post_url 2026-12-16-the-tao-of-pol %}): put the lock where the power is. I wrote it down, and then used the root key because it was there and it worked.
 
