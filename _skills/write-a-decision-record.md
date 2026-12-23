@@ -2,6 +2,7 @@
 title: "Write a Decision Record So Nobody Argues It Again"
 date: 2026-12-23 00:05:00 +0800
 description: "A short file that says what was decided, what lost, and why. When to write one, the four sections, and why you replace a decision instead of editing it."
+status: "Working practice"
 ---
 
 *Six months later, nobody remembers why. So it gets argued again, usually worse.*

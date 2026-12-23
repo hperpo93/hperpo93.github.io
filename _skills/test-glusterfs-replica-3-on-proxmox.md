@@ -2,6 +2,7 @@
 title: "Test GlusterFS Replica 3 on Throwaway Proxmox VMs"
 date: 2026-12-23 00:05:00 +0800
 description: "Three cloud-init VMs, one replicated volume, and five failure tests: one node down, two down, reboots. What actually happened, and the gotchas that bit along the way."
+status: "Tested in a lab"
 ---
 
 *Before you trust shared storage, break it on purpose.*

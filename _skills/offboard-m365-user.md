@@ -2,6 +2,7 @@
 title: "Offboard a Microsoft 365 User Without Losing Their Mail"
 date: 2026-12-17 15:30:00 +0800
 description: "Someone leaves. Block their sign-in and stop paying for their licence, without starting the 30-day countdown that deletes their mailbox. The order matters."
+status: "Used on real servers"
 ---
 
 *Convert first, check, and only then remove the licence.*

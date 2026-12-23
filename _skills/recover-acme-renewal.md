@@ -2,6 +2,7 @@
 title: "Certificates Not Renewing Although the Cron Job Exists"
 date: 2026-12-17 15:25:00 +0800
 description: "When acme.sh runs every day and renews nothing, it's usually looking in the wrong home. How to find the right one, renew, and fix it so it stays fixed."
+status: "Used on real servers"
 ---
 
 *The cron job runs every day. It renews nothing. Nobody notices until the certificate expires.*

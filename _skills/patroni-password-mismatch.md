@@ -2,6 +2,7 @@
 title: "Patroni Can't Log In After a Password Change"
 date: 2026-12-17 15:20:00 +0800
 description: "A Patroni replica stuck at 'lag: unknown', or a whole cluster with no leader, because someone changed the postgres password outside Patroni. How to find it and fix it without printing the password."
+status: "Used on real servers"
 ---
 
 *When `patronictl list` says `lag: unknown` and nobody knows why.*

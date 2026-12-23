@@ -2,6 +2,7 @@
 title: "Rebuild Your Monitoring From Git"
 date: 2026-12-17 15:55:00 +0800
 description: "Your monitoring probably runs on the cluster it watches. When that cluster has a bad day, here's how to bring it back from files, and what you'll lose no matter what."
+status: "Written, not rehearsed"
 ---
 
 *The monitoring usually lives on the thing it monitors. Plan for that.*

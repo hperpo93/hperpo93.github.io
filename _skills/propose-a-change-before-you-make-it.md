@@ -2,6 +2,7 @@
 title: "Propose a Change Before You Make It"
 date: 2026-12-23 00:05:00 +0800
 description: "Before an agent changes anything live, it writes the whole change down, asks once, and does only what was approved. The template, and the rules that make the yes mean something."
+status: "Working practice"
 ---
 
 *Approving one command at a time is easy. Judging the change is not.*

@@ -2,6 +2,7 @@
 title: "When a Monitoring Alert Fires"
 date: 2026-12-17 15:50:00 +0800
 description: "Is it real, how bad is it, what's the first safe thing to do, and who owns it? How I write alert responses for a Prometheus setup on Proxmox, with the entries that taught me something."
+status: "Used on real servers"
 ---
 
 *Is it real, how bad, what's the first safe thing to do, and who owns it?*

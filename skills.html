@@ -4,7 +4,7 @@ title: Skills
 permalink: /skills/
 ---
 <h1 class="hidden">Skills</h1>
-<p class="intro">Some of the skills my AI agent and I have collected while running real work through <a href="{% post_url 2026-12-16-why-i-built-pol %}">pol</a>. Each one was written down after the work, not before it, and kept because it kept being useful.</p>
+<p class="intro">Procedures from infrastructure work, lab tests and building <a href="{% post_url 2026-12-16-why-i-built-pol %}">pol</a>. Some were used on real servers. Others came from a lab, or are ways of working that make changes safer. Each one says which, and each covers the problem, the reasoning, the steps and what to check afterwards.</p>
 <ul class="posts">
-{% assign books = site.skills | sort: "date" | reverse %}{% for book in books %}  <li><a href="{{ book.url }}">{{ book.title }}</a><time datetime="{{ book.date | date_to_xmlschema }}">{{ book.date | date: "%B %-d, %Y" }}</time></li>
+{% assign books = site.skills | sort: "date" | reverse %}{% for book in books %}  <li><div class="entry"><a href="{{ book.url }}">{{ book.title }}</a>{% if book.status %}<span class="tag">{{ book.status }}</span>{% endif %}<span class="desc">{{ book.description }}</span></div><time datetime="{{ book.date | date_to_xmlschema }}">{{ book.date | date: "%B %-d, %Y" }}</time></li>
 {% endfor %}</ul>

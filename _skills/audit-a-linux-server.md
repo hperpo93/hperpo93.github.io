@@ -2,6 +2,7 @@
 title: "Audit a Linux Server, Read-Only"
 date: 2026-12-17 16:00:00 +0800
 description: "A read-only checklist for finding out the state of one Linux server: resources, services, patching, exposure, access, containers and backups. Every finding comes with its command."
+status: "Used on real servers"
 ---
 
 *Find out what's wrong with a server without touching it.*
