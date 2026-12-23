@@ -1,7 +1,7 @@
 ---
 title: "Write a Decision Record So Nobody Argues It Again"
 date: 2026-12-23 00:05:00 +0800
-description: "A short file that says what was decided, what lost, and why. When to write one, the four sections, and why you replace a decision instead of editing it."
+description: "A short file that says what was decided, what lost, why, and how to check it. When to write one, when an agent must stop and propose one, and why you replace a decision instead of editing it."
 status: "Working practice"
 ---
 
@@ -18,6 +18,22 @@ A decision record (an ADR, for "architecture decision record") is a short file t
 When a choice was really argued over, closes off other options, or will look wrong to someone who wasn't there.
 
 **Don't** write one for obvious choices, or ones that are easy to undo. A record for every decision means nobody reads any of them.
+
+## When to stop and propose one
+
+Some decisions get made by accident, halfway through other work. An agent fixing one thing adds a proxy "just for now", and a year later everything depends on it.
+
+So my agents have a short list. Before a change that would do any of these, they stop, say so, and propose a decision record first:
+
+- **Add a service, a dependency or a tool** that something shared will rely on: a new database, a queue, a proxy, an agent on every host.
+- **Contradict or work around an accepted decision.** Propose replacing it instead. Never quietly do the other thing.
+- **Pick between options whose trade-offs aren't obvious**, where someone who wasn't there would ask why.
+- **Be expensive to undo**: where data lives, how the network is laid out, what runs where, who can reach what.
+- **Need a long explanation** in a config comment, a commit message or a handoff note. That "why" belongs in a record.
+
+That one change waits until I've decided. The proposed record is how I see what I'm deciding. The rest of the task carries on.
+
+I took the idea of a list like this from [another ADR skill](https://github.com/skillrecordings/adr-skill) written for coding agents. Theirs is about new dependencies and code patterns. Mine is the same idea for servers.
 
 ## First, check it isn't already decided
 
@@ -45,7 +61,7 @@ supersedes: []            # an earlier ADR this replaces
 ---
 ```
 
-Then four sections:
+Then five sections:
 
 ```markdown
 ## Context
@@ -61,7 +77,13 @@ press release, not a decision record.
 
 ## Consequences
 What this costs. What it rules out. What would make it worth revisiting.
+
+## Verification
+How to tell the decision is actually in place: a command and the output
+it should give, or a check someone can repeat.
 ```
+
+**Verification isn't "we agreed".** It's something a later session, or a later you, can run. "All apps go through the proxy pair" can be checked by looking at where DNS points. A decision nobody can check drifts quietly, and the record goes on saying it's true. If nothing can be checked yet, say what will be, and when.
 
 Set `status: accepted` when the people involved have agreed, and fill in `evidence` with what it rests on.
 
